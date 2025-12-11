@@ -33,7 +33,7 @@ export default function FullPageLayout({
     <div className="min-h-screen bg-gray-100">
         <div className="flex">
              {/* Sidebar */}
-             <div className="hidden lg:flex lg:flex-col lg:fixed lg:inset-y-0 bg-white shadow-lg border-rigth border-gray-200">
+             <div className="hidden lg:flex lg:flex-col lg:fixed lg:inset-y-0 bg-white shadow-lg border-r border-gray-200">
                 <div className="flex items-center h-16 px-6 border-b border-gray-200">
                     <h1 className="text-lg font-bold text-gray-800 ">Compras Ventas</h1>
                 </div>
@@ -58,7 +58,7 @@ export default function FullPageLayout({
                 </nav>
              </div>
              {/* Main Content- container */}
-             <div className="flex-1 lg:ml-64 ">
+             <div className="flex-1 lg:ml-48 ">
                 {/* Top Bar*/}
                 <header className="bg-white shadow-sm border-b border-gray-200 h-16 flex items-center justify-between px-4 lg:px-6">
                     <div className="flex-1 lg:flex-none">
@@ -73,7 +73,7 @@ export default function FullPageLayout({
                     </div>
                 </header>
                 {/* Page Content */}
-                <main className="flex-1 px-4 " >
+                <main className="flex-1 px-2">
                     {children}
                 </main>
              </div>
